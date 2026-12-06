@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T06:48:12Z",
+  "updatedAt": "2026-12-06T04:23:53Z",
   "contributions": [
     {
       "repo": "langgenius/dify",
@@ -20,7 +20,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-23T15:40:07Z",
       "prCreatedAt": "2026-10-23T15:40:07Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "2b35144b",
       "commits": [
         {
@@ -63,7 +63,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-23T15:15:52Z",
       "prCreatedAt": "2026-10-23T15:15:52Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "24b5ed8bcc60aa9a20cf4e3edf1444470e0e6464",
       "commits": [
         {
@@ -105,7 +105,7 @@
       "status": "merged",
       "openedAt": "2026-10-11T08:37:42Z",
       "prCreatedAt": "2026-10-11T08:37:42Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "0c879173b",
       "commits": [
         {
@@ -168,7 +168,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-02T19:27:23Z",
       "prCreatedAt": "2026-10-02T19:41:55Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "e4cc8efa196cf0246ab8121f889d1b1cd71e3cb2",
       "commits": [
         {
@@ -177,27 +177,33 @@
         }
       ],
       "checks": {
-        "Check PR description": "pass",
         "Focused test guidance (report-only)": "pass",
         "Analyze (actions)": "pass",
         "Trivy (image scan, advisory)": "pass",
         "hadolint (Dockerfile lint)": "pass",
         "dependency-review (PR gate)": "pass",
+        "Coverage verification and selection": "pass",
         "gitleaks": "pass",
         "actionlint": "pass",
         "Analyze (javascript-typescript)": "pass",
         "Analyze (python)": "pass",
-        "Check PR title (Conventional Commits)": "pass",
         "Trivy (image scan + SARIF upload)": "skipped",
         "Python syntax (compileall)": "pass",
         "pip-audit (advisory)": "pass",
+        "Native Node regressions": "pass",
         "zizmor (Actions SAST)": "pass",
-        "Flag unmergeable PRs": "pass",
         "JS syntax (node --check)": "pass",
-        "Python tests (pytest 1/4)": "pass",
-        "Python tests (pytest 2/4)": "pass",
-        "Python tests (pytest 3/4)": "pass",
-        "Python tests (pytest 4/4)": "pass",
+        "Chromium application regressions (1/4)": "pass",
+        "Chromium application regressions (2/4)": "pass",
+        "Chromium application regressions (3/4)": "pass",
+        "Chromium application regressions (4/4)": "pass",
+        "Python tests (pytest 1/6)": "pass",
+        "Authoritative native suites": "pass",
+        "Python tests (pytest 2/6)": "pass",
+        "Python tests (pytest 3/6)": "pass",
+        "Python tests (pytest 4/6)": "pass",
+        "Python tests (pytest 5/6)": "pass",
+        "Python tests (pytest 6/6)": "pass",
         "Benchmark GFM rendering security": "pass",
         "CodeQL": "pass"
       },
@@ -231,7 +237,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-03T18:24:30Z",
       "prCreatedAt": "2026-10-03T18:24:30Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "2992bf6d368a11472323e47d3bfed91e79cefc6b",
       "commits": [
         {
@@ -240,9 +246,35 @@
         }
       ],
       "checks": {
-        "Check PR description": "pass",
-        "Check PR title (Conventional Commits)": "pass",
-        "Flag unmergeable PRs": "pass"
+        "Focused test guidance (report-only)": "pass",
+        "Analyze (actions)": "pass",
+        "Trivy (image scan, advisory)": "pass",
+        "hadolint (Dockerfile lint)": "pass",
+        "dependency-review (PR gate)": "pass",
+        "Coverage verification and selection": "pass",
+        "gitleaks": "pass",
+        "actionlint": "pass",
+        "Analyze (javascript-typescript)": "pass",
+        "Analyze (python)": "pass",
+        "Trivy (image scan + SARIF upload)": "skipped",
+        "Python syntax (compileall)": "pass",
+        "pip-audit (advisory)": "pass",
+        "Native Node regressions": "pass",
+        "zizmor (Actions SAST)": "pass",
+        "JS syntax (node --check)": "pass",
+        "Chromium application regressions (1/4)": "pass",
+        "Chromium application regressions (2/4)": "pass",
+        "Chromium application regressions (3/4)": "pass",
+        "Chromium application regressions (4/4)": "pass",
+        "Python tests (pytest 1/6)": "pass",
+        "Authoritative native suites": "pass",
+        "Python tests (pytest 2/6)": "pass",
+        "Python tests (pytest 3/6)": "pass",
+        "Python tests (pytest 4/6)": "pass",
+        "Python tests (pytest 5/6)": "pass",
+        "Python tests (pytest 6/6)": "pass",
+        "Benchmark GFM rendering security": "pass",
+        "CodeQL": "pass"
       },
       "reviews": [
         {
@@ -274,7 +306,7 @@
       "status": "merged",
       "openedAt": "2026-10-03T18:24:30Z",
       "prCreatedAt": "2026-10-03T18:24:30Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "2992bf6d368a11472323e47d3bfed91e79cefc6b",
       "commits": [
         {
@@ -340,7 +372,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-03T18:50:24Z",
       "prCreatedAt": "2026-10-03T18:50:24Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "2992bf6d368a11472323e47d3bfed91e79cefc6b",
       "commits": [
         {
@@ -383,7 +415,7 @@
       "status": "merged",
       "openedAt": "2026-10-03T19:07:12Z",
       "prCreatedAt": "2026-10-03T19:07:12Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "e4cc8efa196cf0246ab8121f889d1b1cd71e3cb2",
       "commits": [
         {
@@ -454,7 +486,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-09T10:12:00Z",
       "prCreatedAt": "2026-10-09T10:13:01Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": null,
       "commits": [
         {
@@ -463,9 +495,35 @@
         }
       ],
       "checks": {
-        "Check PR description": "pass",
-        "Check PR title (Conventional Commits)": "pass",
-        "Flag unmergeable PRs": "pass"
+        "Focused test guidance (report-only)": "pass",
+        "Analyze (actions)": "pass",
+        "Trivy (image scan, advisory)": "pass",
+        "hadolint (Dockerfile lint)": "pass",
+        "dependency-review (PR gate)": "pass",
+        "Coverage verification and selection": "pass",
+        "gitleaks": "pass",
+        "actionlint": "pass",
+        "Analyze (javascript-typescript)": "pass",
+        "Analyze (python)": "pass",
+        "Trivy (image scan + SARIF upload)": "skipped",
+        "Python syntax (compileall)": "pass",
+        "pip-audit (advisory)": "pass",
+        "Native Node regressions": "pass",
+        "zizmor (Actions SAST)": "pass",
+        "JS syntax (node --check)": "pass",
+        "Chromium application regressions (1/4)": "pass",
+        "Chromium application regressions (2/4)": "pass",
+        "Chromium application regressions (3/4)": "pass",
+        "Chromium application regressions (4/4)": "pass",
+        "Python tests (pytest 1/6)": "pass",
+        "Authoritative native suites": "pass",
+        "Python tests (pytest 2/6)": "pass",
+        "Python tests (pytest 3/6)": "pass",
+        "Python tests (pytest 4/6)": "pass",
+        "Python tests (pytest 5/6)": "pass",
+        "Python tests (pytest 6/6)": "pass",
+        "Benchmark GFM rendering security": "pass",
+        "CodeQL": "pass"
       },
       "reviews": [
         {
@@ -497,7 +555,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-09T12:40:19Z",
       "prCreatedAt": "2026-10-09T12:40:19Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "a8c147b238db01dbd00b57774ed8b453f1e43971",
       "commits": [
         {
@@ -506,9 +564,35 @@
         }
       ],
       "checks": {
-        "Check PR description": "pass",
-        "Check PR title (Conventional Commits)": "pass",
-        "Flag unmergeable PRs": "pass"
+        "Focused test guidance (report-only)": "pass",
+        "Analyze (actions)": "pass",
+        "Trivy (image scan, advisory)": "pass",
+        "hadolint (Dockerfile lint)": "pass",
+        "dependency-review (PR gate)": "pass",
+        "Coverage verification and selection": "pass",
+        "gitleaks": "pass",
+        "actionlint": "pass",
+        "Analyze (javascript-typescript)": "pass",
+        "Analyze (python)": "pass",
+        "Trivy (image scan + SARIF upload)": "skipped",
+        "Python syntax (compileall)": "pass",
+        "pip-audit (advisory)": "pass",
+        "Native Node regressions": "pass",
+        "zizmor (Actions SAST)": "pass",
+        "JS syntax (node --check)": "pass",
+        "Chromium application regressions (1/4)": "pass",
+        "Chromium application regressions (2/4)": "pass",
+        "Chromium application regressions (3/4)": "pass",
+        "Chromium application regressions (4/4)": "pass",
+        "Python tests (pytest 1/6)": "pass",
+        "Authoritative native suites": "pass",
+        "Python tests (pytest 2/6)": "pass",
+        "Python tests (pytest 3/6)": "pass",
+        "Python tests (pytest 4/6)": "pass",
+        "Python tests (pytest 5/6)": "pass",
+        "Python tests (pytest 6/6)": "pass",
+        "Benchmark GFM rendering security": "pass",
+        "CodeQL": "pass"
       },
       "reviews": [
         {
@@ -540,7 +624,7 @@
       "status": "merged",
       "openedAt": "2026-10-09T18:42:00Z",
       "prCreatedAt": "2026-10-09T18:42:00Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "12ce3450e858df3dd3139ca133706ed6a1027e17",
       "commits": [
         {
@@ -607,7 +691,7 @@
       "status": "merged",
       "openedAt": "2026-10-09T19:38:18Z",
       "prCreatedAt": "2026-10-09T20:50:15Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "aad0c73abad2c123d89189d839b614cdf9b00c7e",
       "commits": [
         {
@@ -670,7 +754,7 @@
       "status": "merged",
       "openedAt": "2026-10-10T16:55:51Z",
       "prCreatedAt": "2026-10-10T16:55:51Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "b010215",
       "commits": [
         {
@@ -724,7 +808,7 @@
       "status": "merged",
       "openedAt": "2026-10-11T16:45:32Z",
       "prCreatedAt": "2026-10-11T16:45:32Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "c641b0797d032bc24e6fb508f672609c29a6f83f",
       "commits": [
         {
@@ -786,7 +870,7 @@
       "status": "merged",
       "openedAt": "2026-10-11T18:58:36Z",
       "prCreatedAt": "2026-10-11T18:58:36Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "909b97b1617be7d5c1b550759a35f5a8068dc058",
       "commits": [
         {
@@ -846,7 +930,7 @@
       "status": "merged",
       "openedAt": "2026-10-12T09:23:04Z",
       "prCreatedAt": "2026-10-12T09:23:04Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "94e79a07bf",
       "commits": [
         {
@@ -901,7 +985,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-14T15:27:51Z",
       "prCreatedAt": "2026-10-14T15:25:04Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "4cc9fa17653d695d64fb9eee5b33d4de55ff84e8",
       "commits": [
         {
@@ -942,7 +1026,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-14T17:53:21Z",
       "prCreatedAt": "2026-10-14T17:53:21Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "4cc9fa17653d695d64fb9eee5b33d4de55ff84e8",
       "commits": [
         {
@@ -984,7 +1068,7 @@
       "status": "merged",
       "openedAt": "2026-10-16T20:48:05Z",
       "prCreatedAt": "2026-10-16T20:48:05Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "e9b9d723869e6afb01f67f92184897ce59a11827",
       "commits": [
         {
@@ -1056,7 +1140,7 @@
       "status": "merged",
       "openedAt": "2026-10-17T18:19:47Z",
       "prCreatedAt": "2026-10-17T18:19:47Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "e9b9d723869e6afb01f67f92184897ce59a11827",
       "commits": [
         {
@@ -1113,7 +1197,7 @@
       "status": "merged",
       "openedAt": "2026-10-19T12:01:53Z",
       "prCreatedAt": "2026-10-19T12:01:53Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "ff92bdd01c423b833a96c0ece823265c47d0e6be",
       "commits": [
         {
@@ -1170,7 +1254,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-19T13:17:51Z",
       "prCreatedAt": "2026-10-19T13:17:51Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "dc20b216f065af3a487722141da9a29dcac388d1",
       "commits": [
         {
@@ -1233,7 +1317,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-19T17:24:52Z",
       "prCreatedAt": "2026-10-19T17:24:52Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "cc6fea5b40ad559f7ca358a24b1a521451232281",
       "commits": [
         {
@@ -1328,7 +1412,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-20T16:12:03Z",
       "prCreatedAt": "2026-10-20T16:12:03Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "49ea4d08714f9ae519b86ee17b6b50c1dd080f32",
       "commits": [
         {
@@ -1404,7 +1488,7 @@
       "status": "pushed",
       "openedAt": "2026-10-20T16:42:08Z",
       "prCreatedAt": null,
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "5ca49b0720755c585c9a9835f0a479ceea36fb52",
       "commits": [
         {
@@ -1435,10 +1519,10 @@
       "baseBranch": "main",
       "fork": "ShahabAhmed01/pyright",
       "forkUrl": "https://github.com/ShahabAhmed01/pyright",
-      "status": "ci-failed",
+      "status": "ci-running",
       "openedAt": "2026-10-21T19:19:00Z",
       "prCreatedAt": "2026-10-21T19:19:00Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "3afce1fa9c668e051f9f762c5e9d7b43d0494933",
       "commits": [
         {
@@ -1447,16 +1531,8 @@
         }
       ],
       "checks": {
-        "numpy": "pass",
-        "Typecheck": "pass",
-        "Style": "pass",
-        "Test macos-latest": "pass",
-        "Test windows-latest": "pass",
-        "Test ubuntu-latest": "pass",
-        "Build": "pass",
-        "Required": "pass",
-        "Type checker benchmark": "fail",
-        "mypy_primer": "pass",
+        "Type checker benchmark": "pending",
+        "mypy_primer": "pending",
         "license/cla": "pass"
       },
       "reviews": [
@@ -1494,7 +1570,7 @@
       "status": "merged",
       "openedAt": "2026-10-21T19:35:20Z",
       "prCreatedAt": "2026-10-21T19:35:20Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "commits": [
         {
           "sha": "fb0c3ceb20299ebc09d706cccc2f07f76ff67fbc",
@@ -1563,7 +1639,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-21T20:53:14Z",
       "prCreatedAt": "2026-10-21T20:53:14Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "c9bf1edf9e0d388f3e7bebc88576e608ffbc40a4",
       "commits": [
         {
@@ -1643,7 +1719,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-22T19:35:42Z",
       "prCreatedAt": "2026-10-22T19:35:42Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "1a82e6d01f395b43275c77acd289af1eb7090bb9",
       "commits": [
         {
@@ -1653,7 +1729,7 @@
       ],
       "checks": {
         "cla-assistant": "pass",
-        "CodeRabbit": "pass",
+        "CodeRabbit": "skipped",
         "Socket Security: Project Report": "pass",
         "Socket Security: Pull Request Alerts": "pass"
       },
@@ -1685,6 +1761,14 @@
         {
           "author": "coderabbitai",
           "state": "APPROVED"
+        },
+        {
+          "author": "coderabbitai",
+          "state": "CHANGES_REQUESTED"
+        },
+        {
+          "author": "ShahabAhmed01",
+          "state": "COMMENTED"
         }
       ],
       "mergedAt": null,
@@ -1711,7 +1795,7 @@
       "status": "closed-unmerged",
       "openedAt": "2026-10-23T11:59:34Z",
       "prCreatedAt": "2026-10-23T11:59:34Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "b4f1fcae48826790b6f93ca9226d20003bce0eaa",
       "commits": [
         {
@@ -1845,7 +1929,7 @@
       "status": "pr-opened",
       "openedAt": "2026-10-23T13:37:57Z",
       "prCreatedAt": "2026-10-23T13:37:57Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "3ca735b846afcbcf3304d571f296ec542464e08c",
       "commits": [
         {
@@ -1858,22 +1942,17 @@
         }
       ],
       "checks": {
-        "Analyze (actions)": "pass",
-        "version-bump": "pass",
-        "Lint & dependency audit": "pass",
-        "pytest (ubuntu-latest, 3.11)": "pass",
-        "Analyze (python)": "pass",
-        "pytest (ubuntu-latest, 3.14)": "pass",
-        "pytest (ubuntu-latest, 3.15)": "pass",
-        "pytest (windows-latest, 3.14)": "pass",
-        "pytest (windows-latest, 3.15)": "pass",
-        "pytest (macos-latest, 3.14)": "pass",
-        "pytest (macos-latest, 3.15)": "pass",
-        "Dependency audit scheduled (${{ matrix.os }}, Python ${{ matrix.python-version }})": "skipped",
-        "CodeQL": "pass",
         "License compliance check": "pass"
       },
       "reviews": [
+        {
+          "author": "copilot-pull-request-reviewer",
+          "state": "COMMENTED"
+        },
+        {
+          "author": "copilot-pull-request-reviewer",
+          "state": "COMMENTED"
+        },
         {
           "author": "copilot-pull-request-reviewer",
           "state": "COMMENTED"
@@ -1939,7 +2018,7 @@
       "status": "merged",
       "openedAt": "2026-10-23T14:42:23Z",
       "prCreatedAt": "2026-10-23T14:42:23Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "2100c630ba4bd67bb48802c3e7da893a4fdaa1a0",
       "commits": [
         {
@@ -1997,10 +2076,10 @@
       "baseBranch": "main",
       "fork": "ShahabAhmed01/pandas",
       "forkUrl": "https://github.com/ShahabAhmed01/pandas",
-      "status": "pr-opened",
+      "status": "ci-failed",
       "openedAt": "2026-10-24T07:12:09Z",
       "prCreatedAt": "2026-10-24T07:12:09Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "c4d25081f431b35d075f9ec2dfce3a848c9dbc26",
       "commits": [
         {
@@ -2022,10 +2101,12 @@
         "ubuntu-24.04 py312": "pass",
         "ubuntu-24.04 py313": "pass",
         "ubuntu-24.04 py314": "pass",
+        "ubuntu-24.04 py315": "pass",
         "ubuntu-24.04-arm py311": "pass",
         "ubuntu-24.04-arm py312": "pass",
         "ubuntu-24.04-arm py313": "pass",
         "ubuntu-24.04-arm py314": "pass",
+        "ubuntu-24.04-arm py315": "pass",
         "Downstream Compat": "pass",
         "Minimum Versions": "pass",
         "Freethreading": "pass",
@@ -2042,14 +2123,17 @@
         "macos-15-intel py312": "pass",
         "macos-15-intel py313": "pass",
         "macos-15-intel py314": "pass",
+        "macos-15-intel py315": "pass",
         "macos-15 py311": "pass",
         "macos-15 py312": "pass",
         "macos-15 py313": "pass",
         "macos-15 py314": "pass",
+        "macos-15 py315": "pass",
         "windows-2025 py311": "pass",
         "windows-2025 py312": "pass",
         "windows-2025 py313": "pass",
         "windows-2025 py314": "pass",
+        "windows-2025 py315": "pass",
         "Upload nightly packages to Anaconda": "skipped",
         "ASV Benchmarks": "pass",
         "Linux-32-bit": "pass",
@@ -2059,12 +2143,9 @@
         "Windows-MinGW": "pass",
         "Report nightly build failures": "skipped",
         "Clang (ASAN/UBSAN)": "pass",
+        "Clang (ASAN/LSAN)": "fail",
         "create_release": "skipped",
-        "Clang (ASAN/LSAN)": "pass",
-        "python-dev (ubuntu-24.04)": "pass",
-        "python-dev (macos-15-intel)": "pass",
-        "python-dev (macos-15)": "pass",
-        "python-dev (windows-2025)": "pass",
+        "python-dev": "skipped",
         "Pyodide build": "pass",
         "pre-commit.ci - pr": "pass"
       },
@@ -2102,7 +2183,7 @@
       "status": "merged",
       "openedAt": "2026-10-30T04:28:35Z",
       "prCreatedAt": "2026-10-30T04:28:35Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "81f33e465a47bfc745be75d2d97bdbf69123beed",
       "commits": [
         {
@@ -2159,7 +2240,7 @@
       "status": "pr-opened",
       "openedAt": "2026-11-05T20:38:07Z",
       "prCreatedAt": "2026-11-05T20:38:07Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "978361b3785dcd9cba6c733f4555e833e88fc0df",
       "commits": [
         {
@@ -2210,7 +2291,7 @@
       "status": "ci-failed",
       "openedAt": "2026-11-06T09:33:32Z",
       "prCreatedAt": "2026-11-06T09:33:32Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "56b24ef0c6cfdab501844925971204f858185547",
       "commits": [
         {
@@ -2256,7 +2337,7 @@
       "status": "merged",
       "openedAt": "2026-11-12T17:30:26Z",
       "prCreatedAt": "2026-11-12T17:30:26Z",
-      "lastVerified": "2026-12-03T06:48:12Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
       "baseCommit": "4c5f9eef4e0b4aa0de04c75b0d10a740dc4a1f7c",
       "commits": [
         {
@@ -2280,6 +2361,106 @@
       "description": "Made test_round_trip_floating_point a real assertion: replaced partial(pytest.approx, abs=1e-5) (whose return value _round_trip_test discarded) with an asserting helper `assert observed == pytest.approx(expected, abs=1e-5, rel=None)`, mirroring the #1043 timestamp pattern. So float/double/decimal vector round trips now fail CI when read-back values differ by more than 1e-5.",
       "notes": "PR #1248 opened from ShahabAhmed01/python-driver fix/1046-... onto scylladb/python-driver master. mergeable=True, mergeState=blocked (fresh fork PR; checks in progress). security/snyk: success. CodeRabbit and Jira-sync checks in progress. No human review yet. Standalone red/green reproduction confirmed the bug and fix (pytest 9.2.0). Full integration suite needs a Scylla server, not available in this sandbox.",
       "issueUpdatedAt": "2026-11-13T05:34:19Z"
+    },
+    {
+      "repo": "python-attrs/cattrs",
+      "project": "cattrs",
+      "issueNumber": 836,
+      "issueTitle": "bson converter structures TypedDicts (and Counters) as plain dicts, skipping their hooks",
+      "issueUrl": "https://github.com/python-attrs/cattrs/issues/836",
+      "issueState": "OPEN",
+      "issueUpdatedAt": "2026-11-10T17:13:20Z",
+      "prNumber": 837,
+      "prUrl": "https://github.com/python-attrs/cattrs/pull/837",
+      "prState": "open",
+      "prTitle": "Fix bson preconf skipping TypedDict, Counter and defaultdict hooks",
+      "branch": "fix/bson-typeddict-counter-hooks",
+      "baseBranch": "main",
+      "fork": "ShahabAhmed01/cattrs",
+      "forkUrl": "https://github.com/ShahabAhmed01/cattrs",
+      "status": "pr-opened",
+      "openedAt": "2026-11-13T09:44:59Z",
+      "prCreatedAt": "2026-11-13T09:44:59Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
+      "baseCommit": null,
+      "commits": [
+        {
+          "sha": "f53cb1ffc8e25cb7eb8b23c55d159123a837549e",
+          "subject": "Fix bson preconf skipping TypedDict, Counter and defaultdict hooks"
+        }
+      ],
+      "checks": {
+        "docs/readthedocs.org:cattrs": "pass"
+      },
+      "reviews": [
+        {
+          "author": "copilot-pull-request-reviewer",
+          "state": "COMMENTED"
+        }
+      ],
+      "mergedAt": null,
+      "mergeCommit": null,
+      "description": "BsonConverter.is_bson_mapping was registered as a structure hook factory for is_mapping and consulted before the TypedDict/Counter/defaultdict-specific factories, so those types were structured as plain dicts, skipping their hooks; is_bson_mapping now excludes is_typeddict, is_counter and is_defaultdict. Regression tests test_bson_typeddict/test_bson_counter/test_bson_defaultdict are red without the fix and green with it; full suite 1074 passed, ruff clean.",
+      "notes": "Untracked contribution added to the ledger on 2026-12-05 during the 2026-12-05 audit (run covering all open tracked PRs). PR #837 fixes issue #836; rebased onto current main and force-pushed with a lease pinned to the pre-push remote head 95b0f8ec11; head f53cb1ffc8. Copilot review quota-limited (COMMENTED, no findings); no human review yet. CI state at record time: single SUCCESS check run on the rebased head."
+    },
+    {
+      "repo": "microsoft/winget-pkgs",
+      "project": "winget-pkgs",
+      "prNumber": 490778,
+      "prUrl": "https://github.com/microsoft/winget-pkgs/pull/490778",
+      "prState": "open",
+      "prTitle": "Add Relift manifest",
+      "branch": "add-relift",
+      "baseBranch": "master",
+      "fork": "ShahabAhmed01/winget-pkgs",
+      "forkUrl": "https://github.com/ShahabAhmed01/winget-pkgs",
+      "status": "pr-opened",
+      "openedAt": "2026-11-27T06:01:59Z",
+      "prCreatedAt": "2026-11-27T06:01:59Z",
+      "lastVerified": "2026-12-06T04:23:53Z",
+      "baseCommit": null,
+      "commits": [
+        {
+          "sha": "da6b9a54d51439de8dbc54785918c7048b821c77",
+          "subject": "Add Relift manifest"
+        },
+        {
+          "sha": "e9b9fbdc68f33fe48f29c20e01e37f59c2910d06",
+          "subject": "Split relift.vestige manifest into 1.10.0 multi-file set"
+        }
+      ],
+      "checks": {
+        "pre_activation": "skipped",
+        "activation": "skipped",
+        "agent": "skipped",
+        "detection": "skipped",
+        "post_domain_validation_comment": "skipped",
+        "post_pr_comment": "skipped",
+        "safe_outputs": "skipped",
+        "post_transient_security_comment": "skipped",
+        "conclusion": "skipped",
+        "01. Pull Request Validation": "pass",
+        "02. Manifest Validation": "pass",
+        "03. URLs Validation": "pass",
+        "04. URL Domain Validation": "pass",
+        "05. Manifest Policy Validation": "pass",
+        "06. Catalog Content Verification": "pass",
+        "07. Installers Scan": "pass",
+        "08. Installation Validation": "pass",
+        "09. Installer Metadata Validation": "pass",
+        "10. Validation Completed": "pass",
+        "license/cla": "pass"
+      },
+      "reviews": [
+        {
+          "author": "copilot-pull-request-reviewer",
+          "state": "COMMENTED"
+        }
+      ],
+      "mergedAt": null,
+      "mergeCommit": null,
+      "description": "Add Relift (relift.vestige, own project) 0.1.0 to the winget index as a 1.10.0 multi-file manifest set at manifests/r/relift/vestige/0.1.0/ (version + installer + en-US defaultLocale), replacing the prohibited singleton; x64 MSI from the v1.0.0 release with a re-downloaded, hash-verified SHA-256.",
+      "notes": "Untracked contribution added to the ledger on 2026-12-05 during the 2026-12-05 audit. Winget package PRs have no linked issue. 2026-12-05: fixed the two Copilot high-severity findings (manifest directory mismatch and prohibited singleton) by deleting manifests/s/shahabahmed01/relift/0.1.0/relift.vestige.yaml and creating the 1.10.0 three-file set at manifests/r/relift/vestige/0.1.0/ via the Git Data API as fast-forward commit e9b9fbdc on fork branch add-relift (parent da6b9a54); posted @microsoft-github-policy-service agree (CLA) plus a fix-summary comment at 2026-12-05T13:30Z. Validation reran and passed: labels Azure-Pipeline-Passed + Validation-Completed, error label auto-removed. mergeStateStatus BLOCKED on REVIEW_REQUIRED (human maintainer review / CLA sign-off) - not actionable from the author side."
     }
   ]
 }

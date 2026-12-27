@@ -68,16 +68,27 @@ CHECK_STATES = {
 
 
 def gh_json(*args: str):
-    """Run a gh command and parse its JSON output."""
+    """Run a gh command and parse its JSON output.
+
+    Forces UTF-8 decoding regardless of the console code page: gh emits
+    UTF-8 JSON (issue/PR titles carry non-ASCII characters), and the
+    cp1252 default on Windows would raise UnicodeDecodeError in the
+    reader thread, leaving stdout as None.
+    """
     result = subprocess.run(
-        ["gh", *args], capture_output=True, text=True, check=False
+        ["gh", *args],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        check=False,
     )
     if result.returncode != 0:
         raise RuntimeError(
             f"gh {' '.join(args)} failed ({result.returncode}): "
-            f"{result.stderr.strip()}"
+            f"{(result.stderr or '').strip()}"
         )
-    text = result.stdout.strip()
+    text = (result.stdout or "").strip()
     return json.loads(text) if text else None
 
 
